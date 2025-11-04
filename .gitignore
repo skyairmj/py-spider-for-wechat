@@ -80,3 +80,5 @@ batch_results/
 .cursor/
 .cursorindexingignore
 .specstory/
+
+config.json

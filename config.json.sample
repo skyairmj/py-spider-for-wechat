@@ -1,0 +1,13 @@
+{
+    "accounts": ["公众号1", "公众号2"],  # List of WeChat public account names
+    "start_date": "2023-01-01",         # Format: YYYY-MM-DD
+    "end_date": "2023-12-31",           # Format: YYYY-MM-DD
+    "token": "your_wechat_token",       # Get this from browser cookies
+    "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
+        "Cookie": "your_cookie_string"  # Get this from browser
+    },
+    "output_dir": "./output",           # Directory to save results
+    "use_database": True,               # Whether to use SQLite database
+    "db_file": "wechat_articles.db"     # Database file path
+}
